@@ -1,3 +1,4 @@
-Welcome to the owl wiki!
+# Welcome to the owl wiki!
 
-git workflow
+### git workflow
+   * git pull  
