@@ -1,6 +1,7 @@
 # Welcome to the owl wiki!
 
 ### git workflow
+   * git clone https://github.com/xju2/owl.git
    * git checkout -b develop origin/develop
    * git checkout -b czyi develop
    * work on the features/projects as usual
