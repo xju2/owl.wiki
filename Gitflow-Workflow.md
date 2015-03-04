@@ -1,4 +1,4 @@
-### git workflow
+In this page, we described the mandatory workflow, which is called GitFlow. Details are [Here](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow).
    * git clone https://github.com/xju2/owl.git
    * git checkout -b develop origin/develop
    * git checkout -b _czyi_ develop
