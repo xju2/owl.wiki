@@ -2,3 +2,4 @@
    * [gitflow workflow](Gitflow-Workflow)
    * [work plan](work-plan)
    * [decoration plan](decorate-project)
+   * [Machine Learning Algorithms](machine-learning-algorithms)
