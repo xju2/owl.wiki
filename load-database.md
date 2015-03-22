@@ -6,7 +6,7 @@
 
 # or
 * mysqldump -u username -p -v olddatabase > olddbdump.sql
-* mysqladmin -u username -p create newdatabase
+* mysqladmin -u username -p create newdatabase character set utf8;
 * mysql -u username -p newdatabase < olddbdump.sql
 
 
